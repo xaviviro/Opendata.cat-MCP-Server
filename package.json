@@ -13,6 +13,7 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
+    "test": "npm run build && node --test",
     "sync-skills": "rm -rf skills && cp -r ../opendata.cat/public/api/skills skills"
   },
   "files": [
